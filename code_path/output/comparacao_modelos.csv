@@ -1,0 +1,3 @@
+RMSE,MAE,R2,modelo,n_amostras,n_folds
+166.6892867157721,127.66383151695726,0.4325001385508397,RF somente rasters / RF raster-only,14771,5
+162.31886515142546,123.46958757615917,0.46186854435415836,RF rasters + features espaciais / RF rasters + spatial features,14771,5

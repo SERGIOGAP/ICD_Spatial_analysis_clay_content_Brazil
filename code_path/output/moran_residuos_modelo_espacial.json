@@ -1,0 +1,10 @@
+{
+  "variavel": "residuos_RF_espacial",
+  "metodo": "KNN",
+  "k": 18,
+  "componentes_conexos": 1,
+  "I": 0.11424911349404218,
+  "p_sim": 0.001,
+  "status": "calculado",
+  "observacao": "A conectividade foi obtida com a matriz KNN. Interprete o resultado considerando a escolha de k e o desenho amostral."
+}

@@ -1,0 +1,9 @@
+{
+  "variavel": "argila",
+  "metodo": "KNN",
+  "k": 17,
+  "I": 0.5345760410347427,
+  "p_sim": 0.001,
+  "status": "calculado",
+  "observacao": "Matriz KNN conectada. Interprete I e p_sim considerando o desenho amostral."
+}
