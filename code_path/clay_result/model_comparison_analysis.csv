@@ -1,0 +1,4 @@
+﻿Métrica,Modelo baseline,Valor baseline,Modelo espacial,Valor espacial,Diferença (espacial - baseline),Melhoria percentual
+RMSE,RF somente rasters / RF raster-only,166.6892867157721,RF rasters + features espaciais / RF rasters + spatial features,162.31886515142546,-4.370421564346657,2.621897093961905
+MAE,RF somente rasters / RF raster-only,127.66383151695726,RF rasters + features espaciais / RF rasters + spatial features,123.46958757615917,-4.1942439407980885,3.285381529725573
+R²,RF somente rasters / RF raster-only,0.4325001385508397,RF rasters + features espaciais / RF rasters + spatial features,0.46186854435415836,0.029368405803318676,
